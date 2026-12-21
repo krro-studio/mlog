@@ -1,0 +1,25 @@
+# ===== Hugo 构建产物 =====
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# ===== 本地环境变量 =====
+.env
+.env.*
+!.env.example
+
+# ===== Node 依赖（仅当主题/资源管线使用 npm 时） =====
+/node_modules/
+
+# ===== 日志 =====
+*.log
+
+# ===== 编辑器与系统文件 =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+~*

@@ -1,0 +1,15 @@
+
+[params]
+  # ---- 菜单与导航 ----
+  collapsibleMenu = true
+  alwaysopen = true
+
+  themeVariantAuto = ["relearn-light", "relearn-dark"]
+  themeVariant = ["relearn-light", "relearn-dark"]
+
+  # ---- 侧边栏 ----
+  sidebar = true
+
+  # ---- 搜索 ----
+  # 如果页面中混用了其他语言，可取消注释：
+  # additionalContentLanguage = ["en"]

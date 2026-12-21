@@ -1,0 +1,13 @@
+# ===== Markdown =====
+
+[markup]
+[markup.goldmark]
+[markup.goldmark.parser]
+[markup.goldmark.parser.attribute]
+block = true
+
+[markup.highlight]
+lineNumbersInTable = false
+noClasses = false
+
+

@@ -1,0 +1,7 @@
+baseURL = 'https://krro-studio.github.io/'
+locale = 'en-us'
+title = 'Krro Studio'
+theme = "relearn"
+
+
+defaultContentLanguage = "zh-Hans"

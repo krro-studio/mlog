@@ -1,0 +1,11 @@
+
+
+[[menu.shortcuts]]
+  identifier = "shortcuts-tags"
+  url = "/tags/"
+  weight = 10
+
+[[menu.shortcuts]]
+  identifier = "shortcuts-categories"
+  url = "/categories/"
+  weight = 20
