@@ -1,7 +1,7 @@
 ---
 title: 'Kilimil'
 type: chapter
-weight: 1
+weight: 10
 ---
 
 这是一个新章节

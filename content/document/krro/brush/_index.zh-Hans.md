@@ -1,0 +1,7 @@
+---
+title: '笔刷'
+type: chapter
+weight: 1
+---
+
+This is a new chapter.
