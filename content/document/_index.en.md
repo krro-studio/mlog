@@ -1,7 +1,7 @@
 ---
 title: 'Document'
 type: chapter
-weight: 1
+weight: 30
 ---
 
 This is a new chapter.

@@ -1,7 +1,7 @@
 ---
 title: 'Log'
 type: chapter
-weight: 1
+weight: 100
 ---
 
 This is a new chapter.

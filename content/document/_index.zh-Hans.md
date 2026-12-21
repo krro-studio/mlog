@@ -1,7 +1,7 @@
 ---
-title: '文档'
+title: '开发文档'
 type: chapter
-weight: 1
+weight: 50
 ---
 
 这是一个新章节
