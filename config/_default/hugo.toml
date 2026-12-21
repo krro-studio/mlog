@@ -1,4 +1,4 @@
-baseURL = 'https://krro-studio.github.io/mlog/'
+baseURL = 'http://docs.kzre.top/'
 locale = 'en-us'
 title = 'Krro Studio'
 theme = "relearn"
